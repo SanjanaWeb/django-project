@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+.env
+secreat_keys.txt
+secret_keys.txt
+db.sqlite3
+*.sqlite3
